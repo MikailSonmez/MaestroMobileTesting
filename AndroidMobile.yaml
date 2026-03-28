@@ -1,0 +1,20 @@
+appId: cashgiraffe.app
+---
+- launchApp:
+    clearState: false
+- tapOn: Cash Giraffe
+- tapOn: Extra Rewards
+- tapOn: Discover
+- assertVisible: Games
+- tapOn: My Games
+- assertVisible: My Games
+- tapOn: Rewards
+- assertVisible: Rewards
+- tapOn: Wallet
+- assertVisible: Wallet
+- tapOn: Profile
+- assertVisible: Profile
+- tapOn: About
+- assertVisible: Account Info
+- tapOn: 󰅁
+

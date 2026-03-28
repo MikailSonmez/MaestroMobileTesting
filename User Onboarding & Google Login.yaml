@@ -1,0 +1,8 @@
+appId: cashgiraffe.app
+---
+- launchApp:
+    clearState: true
+- tapOn: "Accept"
+- tapOn: "Login with Google"
+- tapOn: "First_account" 
+- assertVisible: "Featured Games"

@@ -1,0 +1,6 @@
+appId: cashgiraffe.app
+---
+- launchApp:
+    clearState: false
+- tapOn: "Profile"
+- tapOn: "Grant Permission"

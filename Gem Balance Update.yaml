@@ -1,0 +1,9 @@
+appId: cashgiraffe.app
+---
+- launchApp:
+    clearState: false
+- assertVisible: "Gem Balance"
+- tapOn: "My Apps"
+- tapOn: "Installed Game"
+- tapOn: "Back"
+- assertVisible: "Gem Balance Increased" 

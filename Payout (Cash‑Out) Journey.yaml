@@ -1,0 +1,10 @@
+appId: cashgiraffe.app
+---
+- launchApp:
+    clearState: false
+- tapOn: "Payouts"
+- tapOn: "PayPal"
+- tapOn: "$0.50"
+- assertVisible: "Confirm Payout"
+- tapOn: "Confirm"
+- assertVisible: "Success"
